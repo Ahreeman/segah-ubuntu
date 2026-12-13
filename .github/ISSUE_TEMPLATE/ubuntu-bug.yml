@@ -1,0 +1,39 @@
+name: Ubuntu extension bug
+description: Report a problem with Segah on Ubuntu GNOME.
+title: "[Ubuntu] "
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include your Ubuntu release, GNOME Shell version, session type (Wayland or Xorg), and Segah version.
+      placeholder: Ubuntu 24.04 LTS, GNOME Shell 46, Wayland, Segah v2
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: For hover issues, describe when the top bar is visible and name any extension that hides it.
+      placeholder: |
+        1. Enable Segah.
+        2. Move the pointer to ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or logs
+      description: Attach a screenshot or paste relevant GNOME Shell journal lines.

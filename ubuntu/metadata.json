@@ -1,0 +1,10 @@
+{
+  "uuid": "segah@segah-calendar",
+  "name": "Segah",
+  "description": "Persian calendar with Jalali, Gregorian and Hijri dates. Hover over the clock or the top-center screen edge when the clock is hidden.",
+  "shell-version": [
+    "46",
+    "50"
+  ],
+  "version": 2
+}
